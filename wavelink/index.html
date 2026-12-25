@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#08080a" />
+<link rel="icon" href="data:," />
+<title>Famo Nation Wavelink 1</title>
+<style>
+  body { margin:0; min-height:100vh; box-sizing:border-box; background:#08080a; color:#fff; font-family:Arial,Helvetica,sans-serif; display:flex; justify-content:center; padding:16px; }
+  .box { max-width:520px; width:100%; align-self:flex-start; border:2px solid #ff6b00; border-radius:10px; padding:16px; background:#0e0e12; box-shadow:0 0 20px rgba(255,107,0,0.4); }
+  .top { display:flex; justify-content:space-between; gap:10px; border-bottom:1px solid #2b1d12; padding-bottom:8px; margin-bottom:12px; font-size:11px; font-weight:bold; }
+  h1 { margin:0 0 6px; font-size:20px; color:#ff6b00; text-transform:uppercase; }
+  .sub { font-size:11px; color:#ffd700; margin-bottom:14px; }
+  label { display:block; font-size:11px; color:#ccc; margin-bottom:4px; font-weight:bold; }
+  input { width:100%; box-sizing:border-box; padding:10px; border-radius:6px; border:1px solid #ff6b00; background:#16161d; color:#fff; font-size:14px; margin-bottom:12px; }
+  .btn { display:block; width:100%; box-sizing:border-box; text-align:center; padding:12px; border-radius:6px; font-weight:bold; font-size:13px; text-decoration:none; border:0; cursor:pointer; margin-bottom:10px; }
+  .orange { background:#ff6b00; color:#000; }
+  .gold { background:linear-gradient(90deg,#d4af37,#f5d76e); color:#000; }
+  .dark { background:#16161d; border:1px solid #ff6b00; color:#ff8533; }
+  .btn:focus-visible, input:focus-visible { outline:2px solid #ffd700; outline-offset:2px; }
+  iframe { width:100%; height:360px; border:1px solid #ff6b00; border-radius:6px; background:#000; display:none; margin-top:10px; }
+  .foot { margin-top:12px; border-top:1px solid #2b1d12; padding-top:8px; font-size:10px; color:#aaa; text-align:center; line-height:1.4; }
+  @media (max-width:380px) { .top { flex-direction:column; } }
+</style>
+</head>
+<body>
+<main class="box">
+  <div class="top"><span style="color:#ff6b00;">● FAMO NATION WAVELINK 1</span><span style="color:#ffd700;">U.S. ISSN 3143-9756</span></div>
+  <h1>Famo Nation Wavelink 1</h1>
+  <div class="sub">Writer's Legacy Team Magazine • ARK NAAN 16766 • Muskogee, OK (Grid: EM25hr)</div>
+  <label for="room">ENTER CHANNEL / CALL CODE (SHARE SAME CODE TO CONNECT):</label>
+  <input id="room" type="text" value="WLTMAG16766" autocomplete="off" />
+  <button class="btn orange" type="button" onclick="startCall(false)">📞 CONNECT LIVE INTERNET VOICE / VIDEO LINE</button>
+  <button class="btn gold" type="button" onclick="startCall(true)">📻 LAUNCH PUSH-TO-TALK WALKIE-TALKIE MODE</button>
+  <a class="btn dark" href="tel:+16053139856">☎️ DIAL PHONE BRIDGE: (605) 313-9856 (CODE: 3976456#)</a>
+  <iframe id="frame" title="Famo Nation Wavelink 1 live connection" allow="camera;microphone;fullscreen;display-capture"></iframe>
+  <div class="foot">Writerslegacyteam Publishing • Wikidata Q142328332 • DOI: 10.5281/zenodo.25511338 • robertaparker.link</div>
+</main>
+<script>
+function startCall(ptt) {
+  var r = document.getElementById('room').value.replace(/[^a-zA-Z0-9_-]/g, '') || 'WLTMAG16766';
+  var f = document.getElementById('frame');
+  f.style.display = 'block';
+  f.src = 'https://vdo.ninja/?room=' + encodeURIComponent(r) + (ptt ? '&ptt=1&novideo=1' : '') + '&label=Famo_Nation_Wavelink_1';
+}
+</script>
+</body>
+</html>
